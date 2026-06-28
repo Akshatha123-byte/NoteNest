@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Upload Material"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/etSubject"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Subject Name"
+        android:textColor="#000000"
+        android:textColorHint="#999999"
+        android:background="@android:drawable/edit_text"
+        android:paddingHorizontal="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Description (Tell us what it is)"
+        android:minLines="3"
+        android:gravity="top"
+        android:textColor="#000000"
+        android:textColorHint="#999999"
+        android:background="@android:drawable/edit_text"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"/>
+
+
+    <EditText
+        android:id="@+id/etPdfLink"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Paste PDF Link"
+        android:textColor="#000000"
+        android:textColorHint="#999999"
+        android:background="@android:drawable/edit_text"
+        android:paddingHorizontal="16dp"
+        android:inputType="textUri"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnUpload"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Upload Material"
+        android:textSize="16sp"
+        android:backgroundTint="#3F51B5"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
